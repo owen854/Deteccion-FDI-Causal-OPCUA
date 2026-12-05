@@ -24,7 +24,8 @@ Documentos de referencia (carpeta `Documentacion/` del repositorio):
 | 03 — Plan de Gestión del Proyecto | Fases, sprints, cronograma, riesgos y calidad |
 | 05 — Estudio comparativo del modelo causal | Grafo físico frente a PCMCI+ y Granger, consolidación y SCM (Fase 5) |
 | 06 — Informe de cierre de la versión 1 | Solución, resultados del detector frente al método base, alcance y requerimientos diferidos (Fases 0 a 7) |
-| Presentación y guion de cierre | Diapositivas de 10 minutos para tres expositores y su guion con tiempos y preguntas probables |
+| Presentación y guion de cierre (v1) | Diapositivas de 10 minutos para tres expositores y su guion con tiempos y preguntas probables |
+| Presentación y guion de cierre (v2) | Versión ampliada de 23 diapositivas (≈ 19 min) con arquitectura, evidencias por fase y resultados por escenario; las 12 esenciales forman la versión de 10 minutos |
 
 Manual de usuario: [docs/manual_usuario.md](docs/manual_usuario.md).
 
@@ -77,6 +78,8 @@ Codigo Fuente/
 ```
 
 ## Inicio rápido (un solo paso)
+
+Guía completa, desde un equipo sin nada instalado hasta el aplicativo funcionando: [GUIA_EJECUCION.md](GUIA_EJECUCION.md).
 
 1. Instale Python 3.12 y dé doble clic en `instalar.bat` (una sola vez).
 2. Dé doble clic en **`FDISim.bat`**. Se abre el navegador con el aplicativo; la primera vez crea los certificados y el modelo causal.
